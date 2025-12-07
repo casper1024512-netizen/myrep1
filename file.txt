@@ -5,3 +5,7 @@ add
 some
 word
 change
+
+one 
+ more 
+commit
